@@ -1,7 +1,7 @@
 Below you'll find a list of all the characters you'll encounter throughout The Company, including those in your household, your office, and your social life!
 
 # Household
-* Ava
+* [Ava](https://github.com/Westane/TheCompanyWiki/wiki/Characters#ava)
 * Dakota
 
 # Office
